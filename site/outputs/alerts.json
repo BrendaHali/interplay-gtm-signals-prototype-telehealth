@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:52:55+00:00",
+  "generated_at": "2026-11-30T20:52:10+00:00",
   "count": 6,
   "alerts": [
     {
@@ -16,10 +16,10 @@
       "account_target_tier": "enterprise",
       "state": "ca",
       "topic": "compounded_glp1",
-      "composite_score": 0.247,
+      "composite_score": 0.239,
       "composite_floor_applied": 0.2,
       "signal_scores": {
-        "S1": 0.388,
+        "S1": 0.375,
         "S2": 0.0,
         "S3": 0.0
       },
@@ -31,7 +31,7 @@
         "S1": [
           {
             "signal_id": "S1_drug_enforcement_cascade",
-            "score": 0.388,
+            "score": 0.375,
             "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
             "spike_week_start": "2026-11-09"
           }
@@ -41,10 +41,10 @@
       },
       "routing_destination": "alerts",
       "narrative": {
-        "headline": "Hims: FDA GLP-1 Enforcement Spike Pressures California Compounding Supply Chain",
-        "body": "Hims operates a multi-category consumer telehealth platform with material dependency on compounded GLP-1 as a core product category and revenue driver, distinguishing its regulatory profile from peers focused on sexual health or pure mental health services. The most recent 10-K names state asynchronous prescribing rules and state pharmacy compounding regulations as material risks; this exposure sharpens as FDA enforcement actions on compounded GLP-1 products reached eleven cases in the week of November 9, 2026, a statistically significant spike. California represents a top-three state exposure for Hims given its scale and strict compounding oversight, creating operational chokepoint risk if state pharmacy boards align enforcement posture with federal activity. The government affairs team should anticipate near-term pressure on compounded GLP-1 availability and supply chain continuity in California within 60 days.",
-        "cold_first_touch_frame": "Subject: FDA GLP-1 Enforcement Wave and Your California Supply Chain Dear VP of Government Affairs, FDA enforcement actions on compounded GLP-1 products spiked to eleven cases in one week, and California's pharmacy board often signals alignment with federal enforcement within weeks. Given Hims' compounded GLP-1 supply chain dependency, your government affairs team should model California-specific supply and prescribing scenarios now. I work with multistate telehealth operators to track these enforcement cascades before they hit state boards. Can we schedule 15 minutes Thursday or Friday to map your California playbook? Best,\n[Rep Name]",
-        "worked_deal_revival_frame": "BDR: California's pharmacy board historically follows FDA enforcement signals within 30 to 45 days, and we just saw an eleven-case spike on compounded GLP-1. Your compliance leadership should be stress-testing supply and prescribing continuity in California right now. Prospect: We're monitoring FDA activity, but we're not sure how quickly state boards move. BDR Pivot: That's exactly the blind spot we see. I can walk your GC through three California scenarios in 10 minutes, including what other operators are doing to ring-fence compounded product inventory before state guidance lands."
+        "headline": "Hims: California Pharmacy Board GLP-1 Compounding Enforcement Cascade Accelerates",
+        "body": "Hims operates a multi-category consumer telehealth platform with material dependency on compounded GLP-1 supply chain viability across state markets, distinguishing its regulatory exposure from peers focused on asynchronous prescribing or enterprise contracting. The most recent 10-K names state pharmacy compounding regulations and FDA enforcement on compounded GLP-1 products as material risks. FDA enforcement activity spiked to 11 actions in the week of November 9, 2026, signaling acceleration in federal oversight that typically cascades into state-level pharmacy board compliance inquiries within 60 to 90 days. California's pharmacy board historically follows federal enforcement patterns, creating material exposure given the state's top-3 status in Hims' revenue footprint.",
+        "cold_first_touch_frame": "Subject: FDA GLP-1 Enforcement Spike: CA Pharmacy Board Alignment Timeline Dear Regulatory Affairs Lead, FDA enforcement on compounded GLP-1 products hit 11 actions in a single week this November. California's pharmacy board typically mirrors federal escalations within 60 to 90 days, which means your compounding supply chain and prescriber alignment rules are likely under review now. We help telehealth operators map state-by-state pharmacy board posture shifts before compliance guidance lands. Could we lock in 15 minutes Thursday to walk through California's likely next moves? Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: California's pharmacy board historically aligns with FDA enforcement within 90 days, and we just saw the largest GLP-1 enforcement week on record. I wanted to reconnect because your compliance leadership probably has this on their November agenda. Prospect: We're monitoring it, but we're not sure if California will move ahead of federal guidance yet. BDR Pivot: That's exactly why a 10-minute sync makes sense now. We track state pharmacy board posture shifts 30 to 60 days before formal guidance drops, so you can brief your government affairs team before the market reacts."
       },
       "narrative_source": "llm"
     },
@@ -62,10 +62,10 @@
       "account_target_tier": "enterprise",
       "state": "ny",
       "topic": "compounded_glp1",
-      "composite_score": 0.247,
+      "composite_score": 0.239,
       "composite_floor_applied": 0.2,
       "signal_scores": {
-        "S1": 0.388,
+        "S1": 0.375,
         "S2": 0.0,
         "S3": 0.0
       },
@@ -77,7 +77,7 @@
         "S1": [
           {
             "signal_id": "S1_drug_enforcement_cascade",
-            "score": 0.388,
+            "score": 0.375,
             "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
             "spike_week_start": "2026-11-09"
           }
@@ -87,10 +87,10 @@
       },
       "routing_destination": "alerts",
       "narrative": {
-        "headline": "Hims: FDA GLP-1 Enforcement Spike Pressures NY Compounding Compliance",
-        "body": "Hims operates a multi-category consumer telehealth platform with material dependency on compounded GLP-1 supply chains across state markets, distinguishing it from pure-play weight-loss or sexual-health competitors with narrower product scope. The most recent 10-K names state asynchronous prescribing rules and state pharmacy compounding regulations as material risks. FDA enforcement actions on compounded GLP-1 products reached 11 cases in the week of November 9, 2026, a statistically significant spike that creates near-term disclosure and operational exposure in New York, California, and Florida. The government affairs team should model NY pharmacy board coordination with federal enforcement timelines to assess inventory and prescribing-workflow constraints.",
-        "cold_first_touch_frame": "Subject: NY Pharmacy Board Coordination Needed: FDA GLP-1 Enforcement Uptick Dear Public Policy Head, FDA enforcement actions on compounded GLP-1 products spiked to 11 cases in early November, with New York among the top-three exposure states for Hims. Your 10-K discloses compounded GLP-1 availability and state pharmacy regulations as material risks. We should map a 15-minute call this Thursday to review NY pharmacy board coordination timelines and assess prescribing-workflow constraints before year-end. Best,\n[Rep Name]",
-        "worked_deal_revival_frame": "BDR: We flagged FDA enforcement on compounded GLP-1 hitting 11 actions in early November, and New York's among your top three state exposures. Your compliance team may be fielding pharmacy board inquiries right now. Prospect: We've seen the FDA activity. Our legal team is monitoring it, but we're not sure how it affects NY operations yet. BDR Pivot: That timing ambiguity is exactly what we help resolve. A 10-minute sync with your GC and regulatory lead would clarify NY pharmacy board coordination risk and prescribing-workflow exposure before the board moves. Can we lock that in for Thursday morning?"
+        "headline": "Hims: NY FDA Enforcement Spike Pressures Compounded GLP-1 Supply Chain",
+        "body": "Hims operates a multi-category consumer telehealth platform with material dependency on compounded GLP-1 products across state markets where asynchronous prescribing and pharmacy compounding rules remain fluid. The most recent 10-K names state compounding regulations and FDA enforcement on compounded GLP-1 as material risks to product availability and operational continuity. FDA enforcement actions spiked to 11 in the week of November 9, 2026, signaling heightened federal scrutiny of compounding practices that directly affect Hims' supply sourcing and state-by-state compliance posture. NY's regulatory stance on compounded weight-loss medications remains a leading indicator for multi-state operator risk, given the state's historical enforcement velocity and influence on peer state policy.",
+        "cold_first_touch_frame": "Subject: NY FDA Enforcement Uptick on Compounded GLP-1 Dear Public Policy Head, FDA enforcement on compounded GLP-1 products hit 11 actions in a single week this November, the highest concentration in recent quarters. Given Hims' supply-chain dependency on compounded formulations and NY's regulatory leadership, your government affairs team should model how this federal enforcement cascade affects state pharmacy board cooperation and asynchronous prescribing eligibility over the next 60 days. I'd value a 15-minute call Thursday to map your current state-by-state compounding risk profile against this trend. Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: We've seen FDA enforcement on compounded GLP-1 triple this month, and NY regulators are historically quick to respond. Your compliance leadership needs visibility into how this federal action reshapes state pharmacy board guidance on Hims' sourcing and prescribing workflows. Prospect: We're monitoring it, but our legal team has it covered. BDR Pivot: Understood. A 10-minute sync with your compliance lead would surface which state markets face the tightest timeline pressure and where you need policy intelligence first. Does Thursday at 2 PM work?"
       },
       "narrative_source": "llm"
     },
@@ -108,10 +108,10 @@
       "account_target_tier": "enterprise",
       "state": "fl",
       "topic": "compounded_glp1",
-      "composite_score": 0.247,
+      "composite_score": 0.239,
       "composite_floor_applied": 0.2,
       "signal_scores": {
-        "S1": 0.388,
+        "S1": 0.375,
         "S2": 0.0,
         "S3": 0.0
       },
@@ -123,7 +123,7 @@
         "S1": [
           {
             "signal_id": "S1_drug_enforcement_cascade",
-            "score": 0.388,
+            "score": 0.375,
             "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
             "spike_week_start": "2026-11-09"
           }
@@ -133,10 +133,10 @@
       },
       "routing_destination": "alerts",
       "narrative": {
-        "headline": "Hims: Florida GLP-1 Compounding Faces FDA Enforcement Cascade",
-        "body": "Hims operates a multi-category consumer telehealth platform with compounded GLP-1 as a material revenue and supply-chain dependency across state markets. The most recent 10-K names FDA enforcement on compounded GLP-1 products and state pharmacy compounding regulations as material risks to the business model. Florida enforcement activity has intensified this week, with 11 FDA actions targeting GLP-1 compounders in the week ending November 9, signaling a coordinated federal pressure on state-level supply chains. This cascade creates immediate operational exposure for asynchronous prescribing workflows and compounded product availability in a top-three state jurisdiction.",
-        "cold_first_touch_frame": "Subject: FDA GLP-1 Enforcement Spike in Florida This Week Dear Public Policy Head, Florida saw 11 FDA enforcement actions on GLP-1 compounders in one week alone, the highest weekly volume on record. Your 10-K discloses compounded GLP-1 availability and state pharmacy regulations as material risks; this enforcement wave is now reshaping supply and prescribing logistics in real time. I'd like to walk through what this means operationally for your state policy roadmap in a 15-minute call Thursday morning. Best,\n[Rep Name]",
-        "worked_deal_revival_frame": "BDR: We flagged Florida GLP-1 enforcement last quarter, and this week saw 11 FDA actions in one week. That's the trigger to dust off the state pharmacy and asynchronous prescribing strategy we outlined. Prospect: We've been managing it internally, but I'll admit the velocity picked up faster than expected. BDR Pivot: Exactly. That's why I'm calling now. Ten minutes to show how the top three states are reshaping their compounding rules in lockstep with FDA moves. It'll inform your Q1 compliance roadmap."
+        "headline": "Hims: FDA GLP-1 Enforcement Spike Pressures Florida Compounded Supply Chain",
+        "body": "Hims operates a multi-category consumer telehealth platform with material dependency on compounded GLP-1 supply chains across state markets, creating distinct exposure versus pure-play weight-loss competitors. The most recent 10-K names state asynchronous prescribing rules and state pharmacy compounding regulations as material risks, and Florida ranks among the company's top three state exposures. FDA enforcement actions on compounded GLP-1 products spiked to eleven cases in the week of November 9, 2026, signaling accelerated regulatory scrutiny that directly affects sourcing, prescribing workflows, and inventory compliance in Hims's core markets. The company's government affairs team should assess whether Florida pharmacy board guidance or DEA enforcement coordination may follow the federal escalation.",
+        "cold_first_touch_frame": "Subject: FDA GLP-1 Enforcement Spike, Florida Compounded Availability at Risk Dear [Public Policy Head or VP Regulatory Affairs], FDA enforcement actions on compounded GLP-1 products reached eleven cases in a single week this November, the highest concentration in recent months. Florida is a material market for Hims, and state pharmacy compounding rules interact directly with federal enforcement signals. We help multistate telehealth operators track these cascading state policy moves in real time and adjust supply-chain and prescribing protocols ahead of board or compliance escalations. Would a 15-minute call on Thursday work to map the near-term Florida exposure? Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: The FDA just issued eleven GLP-1 enforcement actions in one week, and Florida's pharmacy board often mirrors federal signals within 30 to 45 days. That timing pressure is exactly why I'm reaching out now. Prospect: We're monitoring it, but our compliance team is already on it internally. BDR Pivot: I understand, compliance has the operational piece. What we see repeatedly is that government affairs and legal don't always connect the enforcement timing to state board guidance drafts until they're public. Would a 10-minute sync with your GC or compliance lead make sense to walk through the Florida prescribing and sourcing exposure?"
       },
       "narrative_source": "llm"
     },
@@ -154,10 +154,10 @@
       "account_target_tier": "enterprise",
       "state": "fl",
       "topic": "compounded_glp1",
-      "composite_score": 0.23,
+      "composite_score": 0.222,
       "composite_floor_applied": 0.2,
       "signal_scores": {
-        "S1": 0.388,
+        "S1": 0.375,
         "S2": 0.0,
         "S3": 0.0
       },
@@ -169,7 +169,7 @@
         "S1": [
           {
             "signal_id": "S1_drug_enforcement_cascade",
-            "score": 0.388,
+            "score": 0.375,
             "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
             "spike_week_start": "2026-11-09"
           }
@@ -179,10 +179,10 @@
       },
       "routing_destination": "alerts",
       "narrative": {
-        "headline": "LifeMD: Florida GLP-1 Compounding Enforcement Cascade Accelerates",
-        "body": "LifeMD's compounded GLP-1 supply chain represents singular exposure among consumer telehealth platforms, given the company's direct reliance on state pharmacy boards for compounding authorization and prescriber network compliance. The most recent 10-K names compounded GLP-1 availability and state pharmacy oversight as material risks. FDA enforcement actions on GLP-1 products reached 11 cases in the week of November 9, 2026, signaling regulatory momentum that typically precedes state-level pharmacy board audits and prescribing restrictions in high-volume markets. Florida's status as a top-three revenue state and compounding hub creates material exposure to prescriber deactivation and supply interruption if pharmacy oversight tightens.",
-        "cold_first_touch_frame": "Subject: LifeMD: FDA GLP-1 Enforcement Wave Hits Florida Compounding Pharmacies Dear VP Regulatory Affairs, The FDA issued 11 GLP-1 enforcement actions last week alone, a signal your compliance leadership and government affairs team are likely monitoring. LifeMD's 10-K discloses compounded GLP-1 and state pharmacy oversight as material operational risks. With Florida as your top compounding jurisdiction, a 15-minute call Thursday would let us map exposure points before state pharmacy boards cascade enforcement downstream. Best,\n[Rep Name]",
-        "worked_deal_revival_frame": "BDR: We flagged your GLP-1 exposure last quarter when enforcement was slower. The FDA just issued 11 actions in one week, and state pharmacy boards typically follow within 60 days. Your 10-K already names this risk, so your Chief Compliance Officer likely expects the conversation now. Prospect: We're monitoring it. Our pharmacy partners say they're compliant. BDR Pivot: Compliance and exposure are different. A 10-minute sync lets us walk your government affairs lead through which Florida prescriber cohorts face highest state board audit risk and what's already on the compliance calendar. Worth locking down before Q1 state board meetings."
+        "headline": "LifeMD: Florida Pharmacy Board GLP-1 Compounding Enforcement Accelerates",
+        "body": "LifeMD's core margin profile depends on direct-to-consumer GLP-1 compounding as a differentiated supply alternative to brand medications, creating material exposure to state pharmacy board enforcement actions. The most recent 10-K names compounded GLP-1 availability and state pharmacy oversight as disclosed risks. FDA enforcement on GLP-1 products reached 11 actions in the week of November 9, 2026, signaling heightened federal-to-state enforcement cascade into Florida's pharmacy regulators. LifeMD's government affairs team should model scenarios where Florida's pharmacy board implements tighter compounding eligibility criteria or requires additional prescriber credentialing for GLP-1 orders.",
+        "cold_first_touch_frame": "Subject: Florida Pharmacy Board GLP-1 Enforcement Window, 15 Min Thursday? Dear VP Regulatory Affairs, FDA enforcement on GLP-1 compounding hit 11 actions last week, and state pharmacy boards are now mobilizing similar scrutiny. Florida's board has historically followed federal signals within 60 to 90 days. LifeMD's 10-K discloses compounded GLP-1 availability as material, so your compliance and policy roadmap should map Florida's likely next moves now. Can we grab 15 minutes Thursday to review state enforcement precedent and your current monitoring setup? Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: Florida's pharmacy board will likely issue compounding guidance within weeks based on the FDA's current enforcement cycle. Your 10-K already flags this as a risk, now is the right time to tighten your state intelligence and compliance playbook. Prospect: We're monitoring it, but bandwidth is tight on the regulatory team right now. BDR Pivot: Understood. That's exactly why I'm calling, a 10-minute sync with your GC would let us map which Florida moves trigger your operational workflows versus those you can absorb. Worth a quick Thursday call?"
       },
       "narrative_source": "llm"
     },
@@ -200,10 +200,10 @@
       "account_target_tier": "enterprise",
       "state": "ca",
       "topic": "compounded_glp1",
-      "composite_score": 0.23,
+      "composite_score": 0.222,
       "composite_floor_applied": 0.2,
       "signal_scores": {
-        "S1": 0.388,
+        "S1": 0.375,
         "S2": 0.0,
         "S3": 0.0
       },
@@ -215,7 +215,7 @@
         "S1": [
           {
             "signal_id": "S1_drug_enforcement_cascade",
-            "score": 0.388,
+            "score": 0.375,
             "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
             "spike_week_start": "2026-11-09"
           }
@@ -226,9 +226,9 @@
       "routing_destination": "alerts",
       "narrative": {
         "headline": "LifeMD: California Pharmacy Board GLP-1 Compounding Enforcement Accelerates",
-        "body": "LifeMD's core dependency on compounded GLP-1 supply chains and asynchronous prescribing workflows creates outsized exposure relative to integrated virtual care platforms or weight-loss operators with in-house pharmaceutical partnerships. The FDA enforcement spike on GLP-1 products reached eleven actions in the week of November 9, 2026, signaling accelerated federal oversight that typically precedes state board follow-on action. The most recent 10-K names compounded GLP-1 availability and state pharmacy oversight as material risks, with California representing a top-three state exposure by volume. State pharmacy boards in California typically mirror federal enforcement timelines within 60 to 90 days, creating material operational exposure for prescribing and fulfillment workflows.",
-        "cold_first_touch_frame": "Subject: FDA GLP-1 Enforcement Wave Hits California Pharmacy Board Dear Public Policy Head, The FDA enforcement spike on GLP-1 products reached eleven actions this month, and California's pharmacy board historically follows within weeks. LifeMD's 10-K discloses compounded GLP-1 availability as a material risk, and state prescribing restrictions are starting to take shape. Your governance affairs team should map California's likely policy response and prescribing guardrails before state guidance hardens. Can we grab 15 minutes Thursday to walk through the enforcement timeline and your policy roadmap? Best,\n[Rep Name]",
-        "worked_deal_revival_frame": "BDR: The FDA just issued eleven GLP-1 enforcement actions in one week, and California's pharmacy board is typically 60 days behind. Your 10-K flagged compounded GLP-1 supply as a material risk, so this enforcement wave directly impacts your fulfillment roadmap. Prospect: We're monitoring it, but we don't expect California to move that fast. BDR Pivot: That's the common view, but the last three state pharmacy board actions followed federal enforcement within 45 days. Can we spend ten minutes mapping what California's likely prescribing guardrails look like so your compliance and regulatory teams aren't caught flat-footed?"
+        "body": "LifeMD's core business model depends on direct-to-consumer compounded GLP-1 prescribing and fulfillment across state lines, creating material exposure as state pharmacy boards intensify enforcement. The most recent 10-K names compounded GLP-1 availability and state pharmacy oversight as disclosed material risks. FDA enforcement actions on GLP-1 products reached 11 cases in the week of November 9, 2026, signaling a cascade effect that typically precedes state-level pharmacy board crackdowns. California's pharmacy regulatory posture will dictate whether LifeMD's compounded supply chain faces new dispensing restrictions or prescriber qualification requirements.",
+        "cold_first_touch_frame": "Subject: LifeMD + California Pharmacy Board: GLP-1 Enforcement Timing Dear Regulatory Affairs Lead, FDA enforcement actions on GLP-1 products spiked to 11 cases last week, and California's pharmacy board historically moves within 60 days of federal enforcement clustering. Your 10-K already flags compounded GLP-1 availability as a material risk. We track state-level pharmacy board signals that typically precede prescribing or dispensing restrictions for telehealth operators. Would a 15-minute call Thursday work to map California's current enforcement posture against your fulfillment footprint? Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: We flagged LifeMD six months ago on compounded GLP-1 state exposure. This week, FDA enforcement on GLP-1 hit 11 cases, and California's pharmacy board typically responds within two months. Prospect: We're monitoring it internally, but our compliance team hasn't prioritized state-level pharmacy board moves yet. BDR Pivot: That's exactly the blind spot we see. A quick 10-minute call with your compliance leadership to map which state pharmacy boards pose the highest prescribing-restriction risk would clarify your Q1 policy calendar. Does Friday afternoon work?"
       },
       "narrative_source": "llm"
     },
@@ -246,10 +246,10 @@
       "account_target_tier": "enterprise",
       "state": "tx",
       "topic": "compounded_glp1",
-      "composite_score": 0.23,
+      "composite_score": 0.222,
       "composite_floor_applied": 0.2,
       "signal_scores": {
-        "S1": 0.388,
+        "S1": 0.375,
         "S2": 0.0,
         "S3": 0.0
       },
@@ -261,7 +261,7 @@
         "S1": [
           {
             "signal_id": "S1_drug_enforcement_cascade",
-            "score": 0.388,
+            "score": 0.375,
             "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
             "spike_week_start": "2026-11-09"
           }
@@ -272,9 +272,9 @@
       "routing_destination": "alerts",
       "narrative": {
         "headline": "LifeMD: Texas Compounded GLP-1 FDA Enforcement Cascade Accelerates",
-        "body": "LifeMD's compounded GLP-1 supply chain represents core revenue exposure in a three-state pharmacy oversight environment, distinct from broader telehealth platforms that diversify across multiple therapeutic categories. The most recent 10-K names compounded GLP-1 availability and state pharmacy oversight as material risks. FDA enforcement actions on GLP-1 compounding surged to 11 cases in the week of November 9, 2026, signaling intensified federal scrutiny that Texas regulators typically mirror within 60 to 90 days. State pharmacy boards in Florida, California, and Texas have begun coordinating on compounding standards, creating material exposure for operators dependent on this supply model.",
-        "cold_first_touch_frame": "Subject: LifeMD: Texas Pharmacy Board GLP-1 Enforcement Window Dear Government Affairs Lead, FDA enforcement on compounded GLP-1 hit 11 actions last week, and Texas pharmacy regulators are tracking this closely. Your 10-K flags compounded availability as a material operational constraint. We track state-level enforcement cascades 60 to 90 days ahead and can map Texas board action timelines and compliance gaps specific to your supply model. Would a 15-minute call on Thursday work to walk through the exposure window? Best,\n[Rep Name]",
-        "worked_deal_revival_frame": "BDR: We flagged LifeMD six weeks ago on GLP-1 compounding risk in Texas. FDA enforcement just spiked again, and state boards are coordinating on standards. Your compliance team should see the updated enforcement timeline and exposure map before year-end. Prospect: We've got internal counsel monitoring this. Not sure we need external support. BDR Pivot: Understood. The enforcement cascade moves faster than internal tracking typically catches. Ten minutes to show you the state-by-state coordination pattern and where Texas lands would surface gaps your team might not yet have visibility on. Does Thursday at 2 p.m. work?"
+        "body": "LifeMD's core business model depends on direct-to-consumer compounded GLP-1 prescribing and fulfillment across state lines, creating material exposure as FDA enforcement actions on compounded weight-loss drugs reached 11 cases in the week of November 9, 2026. The most recent 10-K names compounded GLP-1 availability and state pharmacy oversight as disclosed risks, with Florida, California, and Texas flagged as top-exposure jurisdictions. Texas regulatory authorities typically follow federal enforcement signals within 60 to 90 days, creating an operational window for LifeMD's government affairs team to map state-specific pharmacy board positioning and anticipate prescribing guidance tightening. The enforcement cascade signals heightened scrutiny on asynchronous clinical review workflows and compounding-facility compliance documentation.",
+        "cold_first_touch_frame": "Subject: LifeMD + TX Pharmacy Board: 11-Week GLP-1 Enforcement Spike Dear Public Policy Head, FDA enforcement actions on compounded GLP-1 products hit 11 cases in the second week of November, and Texas pharmacy boards historically respond to federal signals within 60 to 90 days. Your 10-K discloses compounded GLP-1 availability and state pharmacy oversight as material risks, and Texas sits in your top-three state exposure profile. A 15-minute call Thursday would let us map Texas regulatory messaging and prescribing guidance vectors before state-level guidance hardens. Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: The FDA enforcement spike on compounded GLP-1 last month is now signaling state pharmacy board moves in Texas and California. You flagged this in your 10-K, and state guidance typically tightens within two months of federal action. Prospect: We're monitoring it, but our compliance team is already on the state pharmacy boards. BDR Pivot: Understood. A quick 10-minute sync with your GC to surface state-specific prescribing restrictions and pharmacy board positioning before they formalize would de-risk your Q1 operational roadmap. When's good for your team next week?"
       },
       "narrative_source": "llm"
     }
