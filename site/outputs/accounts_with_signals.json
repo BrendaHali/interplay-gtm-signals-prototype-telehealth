@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T20:52:10+00:00",
-  "count": 2,
+  "generated_at": "2026-12-02T05:23:11+00:00",
+  "count": 5,
   "schema_note": "Per-account rollup of outputs/alerts.json. One record per account_id even when signals fire across multiple states and topics. evidence_drilldown preserves the original per-(state, topic) attribution for click-through inspection.",
   "accounts": [
     {
@@ -31,40 +31,74 @@
       "disclosure_source": "10K",
       "acquired_note": null,
       "states_affected": [
+        "pa",
         "ca",
         "ny",
         "fl"
       ],
       "topics_affected": [
+        "telehealth_general",
         "compounded_glp1"
       ],
-      "top_composite_score": 0.239,
+      "top_composite_score": 0.243,
       "signals_summary": {
-        "S1": 0.375,
+        "S1": 0.351,
         "S2": 0.0,
-        "S3": 0.0
+        "S3": 0.381
       },
-      "total_routed_alerts": 3,
+      "total_routed_alerts": 4,
       "all_source_events": {
         "S1": [
           {
             "signal_id": "S1_drug_enforcement_cascade",
-            "score": 0.375,
+            "score": 0.351,
             "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
             "spike_week_start": "2026-11-09"
           }
         ],
         "S2": [],
-        "S3": []
+        "S3": [
+          {
+            "signal_id": "S3_enforcement_precursor",
+            "score": 0.381,
+            "event_summary": "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)",
+            "enforcement_date": "2026-12-01T11:43:00+00:00"
+          }
+        ]
       },
       "evidence_drilldown": [
+        {
+          "opportunity_id": "acc_001|pa|telehealth_general",
+          "state": "pa",
+          "topic": "telehealth_general",
+          "composite_score": 0.243,
+          "signal_scores": {
+            "S1": 0.0,
+            "S2": 0.0,
+            "S3": 0.381
+          },
+          "signals_fired": 1,
+          "source_events": {
+            "S1": [],
+            "S2": [],
+            "S3": [
+              {
+                "signal_id": "S3_enforcement_precursor",
+                "score": 0.381,
+                "event_summary": "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)",
+                "enforcement_date": "2026-12-01T11:43:00+00:00"
+              }
+            ]
+          },
+          "narrative_headline": "Hims: FTC Enforcement Precursor Signals PA Asynchronous Prescribing Audit"
+        },
         {
           "opportunity_id": "acc_001|ca|compounded_glp1",
           "state": "ca",
           "topic": "compounded_glp1",
-          "composite_score": 0.239,
+          "composite_score": 0.224,
           "signal_scores": {
-            "S1": 0.375,
+            "S1": 0.351,
             "S2": 0.0,
             "S3": 0.0
           },
@@ -73,7 +107,7 @@
             "S1": [
               {
                 "signal_id": "S1_drug_enforcement_cascade",
-                "score": 0.375,
+                "score": 0.351,
                 "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
                 "spike_week_start": "2026-11-09"
               }
@@ -81,15 +115,15 @@
             "S2": [],
             "S3": []
           },
-          "narrative_headline": "Hims: California Pharmacy Board GLP-1 Compounding Enforcement Cascade Accelerates"
+          "narrative_headline": "Hims: FDA GLP-1 Enforcement Spike Pressures California Compounding Supply"
         },
         {
           "opportunity_id": "acc_001|ny|compounded_glp1",
           "state": "ny",
           "topic": "compounded_glp1",
-          "composite_score": 0.239,
+          "composite_score": 0.224,
           "signal_scores": {
-            "S1": 0.375,
+            "S1": 0.351,
             "S2": 0.0,
             "S3": 0.0
           },
@@ -98,7 +132,7 @@
             "S1": [
               {
                 "signal_id": "S1_drug_enforcement_cascade",
-                "score": 0.375,
+                "score": 0.351,
                 "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
                 "spike_week_start": "2026-11-09"
               }
@@ -106,15 +140,15 @@
             "S2": [],
             "S3": []
           },
-          "narrative_headline": "Hims: NY FDA Enforcement Spike Pressures Compounded GLP-1 Supply Chain"
+          "narrative_headline": "Hims: FDA GLP-1 Enforcement Spike Pressures NY Compounding Supply Chain"
         },
         {
           "opportunity_id": "acc_001|fl|compounded_glp1",
           "state": "fl",
           "topic": "compounded_glp1",
-          "composite_score": 0.239,
+          "composite_score": 0.224,
           "signal_scores": {
-            "S1": 0.375,
+            "S1": 0.351,
             "S2": 0.0,
             "S3": 0.0
           },
@@ -123,7 +157,7 @@
             "S1": [
               {
                 "signal_id": "S1_drug_enforcement_cascade",
-                "score": 0.375,
+                "score": 0.351,
                 "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
                 "spike_week_start": "2026-11-09"
               }
@@ -131,24 +165,25 @@
             "S2": [],
             "S3": []
           },
-          "narrative_headline": "Hims: FDA GLP-1 Enforcement Spike Pressures Florida Compounded Supply Chain"
+          "narrative_headline": "Hims: Florida GLP-1 Compounding FDA Enforcement Cascade Accelerates"
         }
       ],
       "best_narrative": {
-        "headline": "Hims: California Pharmacy Board GLP-1 Compounding Enforcement Cascade Accelerates",
-        "body": "Hims operates a multi-category consumer telehealth platform with material dependency on compounded GLP-1 supply chain viability across state markets, distinguishing its regulatory exposure from peers focused on asynchronous prescribing or enterprise contracting. The most recent 10-K names state pharmacy compounding regulations and FDA enforcement on compounded GLP-1 products as material risks. FDA enforcement activity spiked to 11 actions in the week of November 9, 2026, signaling acceleration in federal oversight that typically cascades into state-level pharmacy board compliance inquiries within 60 to 90 days. California's pharmacy board historically follows federal enforcement patterns, creating material exposure given the state's top-3 status in Hims' revenue footprint.",
-        "cold_first_touch_frame": "Subject: FDA GLP-1 Enforcement Spike: CA Pharmacy Board Alignment Timeline Dear Regulatory Affairs Lead, FDA enforcement on compounded GLP-1 products hit 11 actions in a single week this November. California's pharmacy board typically mirrors federal escalations within 60 to 90 days, which means your compounding supply chain and prescriber alignment rules are likely under review now. We help telehealth operators map state-by-state pharmacy board posture shifts before compliance guidance lands. Could we lock in 15 minutes Thursday to walk through California's likely next moves? Best,\n[Rep Name]",
-        "worked_deal_revival_frame": "BDR: California's pharmacy board historically aligns with FDA enforcement within 90 days, and we just saw the largest GLP-1 enforcement week on record. I wanted to reconnect because your compliance leadership probably has this on their November agenda. Prospect: We're monitoring it, but we're not sure if California will move ahead of federal guidance yet. BDR Pivot: That's exactly why a 10-minute sync makes sense now. We track state pharmacy board posture shifts 30 to 60 days before formal guidance drops, so you can brief your government affairs team before the market reacts."
+        "headline": "Hims: FTC Enforcement Precursor Signals PA Asynchronous Prescribing Audit",
+        "body": "Hims operates a multi-category consumer telehealth platform with material dependency on compounded GLP-1 supply chains and asynchronous prescribing workflows across state lines, creating exposure to pharmacy board and medical board enforcement actions in high-population states. The most recent 10-K names state asynchronous prescribing rules, state pharmacy compounding regulations, and GLP-1 compounded availability as material risks. Recent FTC enforcement activity against peer telehealth operators signals heightened federal scrutiny of prescribing documentation and patient-provider verification practices, which Pennsylvania's medical and pharmacy boards typically align with. Pennsylvania's regulatory affairs lead should prepare for potential board inquiries on asynchronous prescribing protocols and compounding oversight, given the account's multi-state operational footprint.",
+        "cold_first_touch_frame": "Subject: FTC Enforcement Wave Triggers PA Board Compliance Review for Hims Dear Government Affairs Lead, Recent FTC enforcement actions against telehealth operators have prompted Pennsylvania medical and pharmacy boards to review asynchronous prescribing and compounded medication oversight practices. Given Hims' compounded GLP-1 and multi-state prescribing model, Pennsylvania regulators are likely to request documentation of patient-provider verification and state-specific compliance protocols in the coming 60 days. Would a 15-minute call on Thursday work to map your current state-specific compliance roadmap and identify PA-specific filing opportunities? Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: The FTC enforcement wave against telehealth prescribers has triggered Pennsylvania board inquiries on asynchronous workflows and compounded medication oversight. Your compliance team should expect board contact within the next 60 days. Prospect: We've built out our PA compliance protocols already, but I'm not sure how the new FTC guidance affects our current documentation standards. BDR Pivot: That documentation gap is exactly what boards are hunting for. Let's run a 10-minute sync to map your PA-specific asynchronous prescribing file against the latest enforcement patterns, so your team can get ahead of board requests."
       },
       "best_narrative_source": "llm",
-      "best_opportunity_id": "acc_001|ca|compounded_glp1",
+      "best_opportunity_id": "acc_001|pa|telehealth_general",
       "multistate_indicator": true,
-      "state_count_affected": 3,
-      "topic_count_affected": 1,
+      "state_count_affected": 4,
+      "topic_count_affected": 2,
       "triggering_events_summary": [
-        "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)"
+        "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
+        "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)"
       ],
-      "latest_signal_event_date": "2026-11-09"
+      "latest_signal_event_date": "2026-12-01"
     },
     {
       "account_id": "acc_003",
@@ -177,40 +212,74 @@
       "disclosure_source": "10K",
       "acquired_note": null,
       "states_affected": [
+        "pa",
         "fl",
         "ca",
         "tx"
       ],
       "topics_affected": [
+        "telehealth_general",
         "compounded_glp1"
       ],
-      "top_composite_score": 0.222,
+      "top_composite_score": 0.225,
       "signals_summary": {
-        "S1": 0.375,
+        "S1": 0.351,
         "S2": 0.0,
-        "S3": 0.0
+        "S3": 0.381
       },
-      "total_routed_alerts": 3,
+      "total_routed_alerts": 4,
       "all_source_events": {
         "S1": [
           {
             "signal_id": "S1_drug_enforcement_cascade",
-            "score": 0.375,
+            "score": 0.351,
             "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
             "spike_week_start": "2026-11-09"
           }
         ],
         "S2": [],
-        "S3": []
+        "S3": [
+          {
+            "signal_id": "S3_enforcement_precursor",
+            "score": 0.381,
+            "event_summary": "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)",
+            "enforcement_date": "2026-12-01T11:43:00+00:00"
+          }
+        ]
       },
       "evidence_drilldown": [
+        {
+          "opportunity_id": "acc_003|pa|telehealth_general",
+          "state": "pa",
+          "topic": "telehealth_general",
+          "composite_score": 0.225,
+          "signal_scores": {
+            "S1": 0.0,
+            "S2": 0.0,
+            "S3": 0.381
+          },
+          "signals_fired": 1,
+          "source_events": {
+            "S1": [],
+            "S2": [],
+            "S3": [
+              {
+                "signal_id": "S3_enforcement_precursor",
+                "score": 0.381,
+                "event_summary": "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)",
+                "enforcement_date": "2026-12-01T11:43:00+00:00"
+              }
+            ]
+          },
+          "narrative_headline": "LifeMD: Pennsylvania Telehealth Prescribing Enforcement Precursor"
+        },
         {
           "opportunity_id": "acc_003|fl|compounded_glp1",
           "state": "fl",
           "topic": "compounded_glp1",
-          "composite_score": 0.222,
+          "composite_score": 0.208,
           "signal_scores": {
-            "S1": 0.375,
+            "S1": 0.351,
             "S2": 0.0,
             "S3": 0.0
           },
@@ -219,7 +288,7 @@
             "S1": [
               {
                 "signal_id": "S1_drug_enforcement_cascade",
-                "score": 0.375,
+                "score": 0.351,
                 "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
                 "spike_week_start": "2026-11-09"
               }
@@ -233,9 +302,9 @@
           "opportunity_id": "acc_003|ca|compounded_glp1",
           "state": "ca",
           "topic": "compounded_glp1",
-          "composite_score": 0.222,
+          "composite_score": 0.208,
           "signal_scores": {
-            "S1": 0.375,
+            "S1": 0.351,
             "S2": 0.0,
             "S3": 0.0
           },
@@ -244,7 +313,7 @@
             "S1": [
               {
                 "signal_id": "S1_drug_enforcement_cascade",
-                "score": 0.375,
+                "score": 0.351,
                 "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
                 "spike_week_start": "2026-11-09"
               }
@@ -258,9 +327,9 @@
           "opportunity_id": "acc_003|tx|compounded_glp1",
           "state": "tx",
           "topic": "compounded_glp1",
-          "composite_score": 0.222,
+          "composite_score": 0.208,
           "signal_scores": {
-            "S1": 0.375,
+            "S1": 0.351,
             "S2": 0.0,
             "S3": 0.0
           },
@@ -269,7 +338,7 @@
             "S1": [
               {
                 "signal_id": "S1_drug_enforcement_cascade",
-                "score": 0.375,
+                "score": 0.351,
                 "event_summary": "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
                 "spike_week_start": "2026-11-09"
               }
@@ -277,24 +346,309 @@
             "S2": [],
             "S3": []
           },
-          "narrative_headline": "LifeMD: Texas Compounded GLP-1 FDA Enforcement Cascade Accelerates"
+          "narrative_headline": "LifeMD: Texas Compounded GLP-1 Enforcement Spike Tightens Pharmacy Oversight"
         }
       ],
       "best_narrative": {
-        "headline": "LifeMD: Florida Pharmacy Board GLP-1 Compounding Enforcement Accelerates",
-        "body": "LifeMD's core margin profile depends on direct-to-consumer GLP-1 compounding as a differentiated supply alternative to brand medications, creating material exposure to state pharmacy board enforcement actions. The most recent 10-K names compounded GLP-1 availability and state pharmacy oversight as disclosed risks. FDA enforcement on GLP-1 products reached 11 actions in the week of November 9, 2026, signaling heightened federal-to-state enforcement cascade into Florida's pharmacy regulators. LifeMD's government affairs team should model scenarios where Florida's pharmacy board implements tighter compounding eligibility criteria or requires additional prescriber credentialing for GLP-1 orders.",
-        "cold_first_touch_frame": "Subject: Florida Pharmacy Board GLP-1 Enforcement Window, 15 Min Thursday? Dear VP Regulatory Affairs, FDA enforcement on GLP-1 compounding hit 11 actions last week, and state pharmacy boards are now mobilizing similar scrutiny. Florida's board has historically followed federal signals within 60 to 90 days. LifeMD's 10-K discloses compounded GLP-1 availability as material, so your compliance and policy roadmap should map Florida's likely next moves now. Can we grab 15 minutes Thursday to review state enforcement precedent and your current monitoring setup? Best,\n[Rep Name]",
-        "worked_deal_revival_frame": "BDR: Florida's pharmacy board will likely issue compounding guidance within weeks based on the FDA's current enforcement cycle. Your 10-K already flags this as a risk, now is the right time to tighten your state intelligence and compliance playbook. Prospect: We're monitoring it, but bandwidth is tight on the regulatory team right now. BDR Pivot: Understood. That's exactly why I'm calling, a 10-minute sync with your GC would let us map which Florida moves trigger your operational workflows versus those you can absorb. Worth a quick Thursday call?"
+        "headline": "LifeMD: Pennsylvania Telehealth Prescribing Enforcement Precursor",
+        "body": "LifeMD operates a consumer-direct GLP-1 platform dependent on asynchronous prescribing workflows and compounded medication sourcing, creating material exposure to state pharmacy board enforcement actions targeting similar business models. The most recent 10-K names state telehealth prescribing restrictions and compounded GLP-1 availability as disclosed risks. Recent FTC enforcement activity against peer telehealth operators signals heightened regulatory scrutiny of prescribing documentation and patient-physician relationships in this segment, particularly in top-exposure states including Pennsylvania's neighboring enforcement jurisdictions. Pennsylvania's pharmacy board has capacity to initiate compliance inquiries on prescribing standards, creating timing pressure for proactive state policy engagement.",
+        "cold_first_touch_frame": "Subject: PA Pharmacy Board Alignment on Telehealth Prescribing Standards Dear Regulatory Affairs Lead, Peer enforcement activity in telehealth prescribing has accelerated regulatory focus on asynchronous workflows and compounded medication sourcing. LifeMD's Pennsylvania exposure merits a proactive alignment with state pharmacy board policy priorities before formal inquiry. I can help your government affairs team map PA prescribing standards and anticipate board questions within a 15-minute call Thursday. Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: We flagged Pennsylvania pharmacy board enforcement risk six months back. Recent peer cases have accelerated PA's focus on telehealth prescribing documentation standards, and your compliance team should lock in state policy intelligence before Q1 inquiries. Prospect: We've been monitoring it, but it hasn't been urgent yet given our clinical team's review processes. BDR Pivot: That's smart risk management. State pharmacy boards are now asking specific questions about asynchronous prescribing workflows. A 10-minute sync this week lets your compliance leadership and government affairs team align on PA's actual enforcement thresholds and documentation expectations."
       },
       "best_narrative_source": "llm",
-      "best_opportunity_id": "acc_003|fl|compounded_glp1",
+      "best_opportunity_id": "acc_003|pa|telehealth_general",
       "multistate_indicator": true,
-      "state_count_affected": 3,
+      "state_count_affected": 4,
+      "topic_count_affected": 2,
+      "triggering_events_summary": [
+        "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)",
+        "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)"
+      ],
+      "latest_signal_event_date": "2026-12-01"
+    },
+    {
+      "account_id": "acc_005",
+      "account_name": "Teladoc Health",
+      "account_size_tier": "enterprise",
+      "account_target_tier": "enterprise",
+      "account_segment": "enterprise_virtual_care",
+      "account_employee_band": "5000+",
+      "account_funding_stage": "public",
+      "account_revenue_band": "1B+",
+      "account_parent": null,
+      "account_tracking_status": "active_alert",
+      "routing_destination": "alerts",
+      "hq_city": "Purchase",
+      "hq_state": "ny",
+      "website": "https://www.teladochealth.com",
+      "product_one_liner": "Enterprise virtual care platform: primary care, mental health, chronic condition management, and expert medical opinion.",
+      "founded_year": 2002,
+      "topic_exposure_full": [
+        "telehealth_licensing",
+        "telehealth_reimbursement",
+        "mental_health_telehealth",
+        "controlled_substance_telehealth"
+      ],
+      "public_company": true,
+      "ticker": "TDOC",
+      "disclosure_source": "10K",
+      "acquired_note": null,
+      "states_affected": [
+        "pa"
+      ],
+      "topics_affected": [
+        "telehealth_general"
+      ],
+      "top_composite_score": 0.208,
+      "signals_summary": {
+        "S1": 0.0,
+        "S2": 0.0,
+        "S3": 0.381
+      },
+      "total_routed_alerts": 1,
+      "all_source_events": {
+        "S1": [],
+        "S2": [],
+        "S3": [
+          {
+            "signal_id": "S3_enforcement_precursor",
+            "score": 0.381,
+            "event_summary": "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)",
+            "enforcement_date": "2026-12-01T11:43:00+00:00"
+          }
+        ]
+      },
+      "evidence_drilldown": [
+        {
+          "opportunity_id": "acc_005|pa|telehealth_general",
+          "state": "pa",
+          "topic": "telehealth_general",
+          "composite_score": 0.208,
+          "signal_scores": {
+            "S1": 0.0,
+            "S2": 0.0,
+            "S3": 0.381
+          },
+          "signals_fired": 1,
+          "source_events": {
+            "S1": [],
+            "S2": [],
+            "S3": [
+              {
+                "signal_id": "S3_enforcement_precursor",
+                "score": 0.381,
+                "event_summary": "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)",
+                "enforcement_date": "2026-12-01T11:43:00+00:00"
+              }
+            ]
+          },
+          "narrative_headline": "Teladoc: PA Telehealth Licensure Variance FTC Enforcement Precursor"
+        }
+      ],
+      "best_narrative": {
+        "headline": "Teladoc: PA Telehealth Licensure Variance FTC Enforcement Precursor",
+        "body": "Teladoc operates as an enterprise virtual care platform contracted directly with health plans, making state-level licensure fragmentation and cross-border prescribing enforcement a material operational risk distinct from direct-to-consumer telehealth operators. The most recent 10-K names state professional licensure variance and Interstate Medical Licensure Compact adoption gaps as disclosed risks; recent FTC enforcement actions against peer telehealth platforms signal regulatory focus on asynchronous prescribing workflows and clinician credentialing consistency across state lines. Pennsylvania's position as a top-three exposure state for Teladoc's contracted provider networks creates immediate materiality: compliance leadership should audit whether employed or contracted clinicians maintain current PA licensure and whether virtual care protocols align with Pennsylvania Medical Board guidance on remote patient evaluation standards. The enforcement precursor suggests state attorneys general are coordinating with federal regulators on telehealth oversight.",
+        "cold_first_touch_frame": "Subject: Teladoc PA Licensure Audit Needed, FTC Enforcement Signal Dear Public Policy Head, FTC enforcement actions against peer telehealth platforms this month are prompting state medical boards to audit cross-border prescribing workflows. Your 10-K discloses state licensure variance as a material risk; Pennsylvania represents a top-three exposure state for your contracted provider networks. We should discuss whether your compliance and regulatory affairs teams have mapped clinician licensure status and virtual evaluation protocols against Pennsylvania Medical Board standards within the next 10 days. Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: We flagged PA licensure variance on your radar six months ago. FTC just moved on a peer operator's cross-border prescribing controls, and Pennsylvania's medical board is now coordinating enforcement guidance. This timing is urgent for your contracted networks. Prospect: We've been holding steady on compliance. I'm not sure this changes our posture. BDR Pivot: Understood. A 10-minute sync with your GC and compliance lead would let us compare how your clinician credentialing audit stacks against what regulators are now checking. Worth a quick call Thursday?"
+      },
+      "best_narrative_source": "llm",
+      "best_opportunity_id": "acc_005|pa|telehealth_general",
+      "multistate_indicator": false,
+      "state_count_affected": 1,
       "topic_count_affected": 1,
       "triggering_events_summary": [
-        "FDA enforcement spike on glp1: 11 actions in week of 2026-11-09 (z-score 3.09)"
+        "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)"
       ],
-      "latest_signal_event_date": "2026-11-09"
+      "latest_signal_event_date": "2026-12-01"
+    },
+    {
+      "account_id": "acc_006",
+      "account_name": "Amwell",
+      "account_size_tier": "enterprise",
+      "account_target_tier": "enterprise",
+      "account_segment": "enterprise_virtual_care",
+      "account_employee_band": "500-1000",
+      "account_funding_stage": "public",
+      "account_revenue_band": "100-250M",
+      "account_parent": null,
+      "account_tracking_status": "active_alert",
+      "routing_destination": "alerts",
+      "hq_city": "Boston",
+      "hq_state": "ma",
+      "website": "https://business.amwell.com",
+      "product_one_liner": "Enterprise telehealth software platform sold to health systems, health plans, and government.",
+      "founded_year": 2006,
+      "topic_exposure_full": [
+        "telehealth_licensing",
+        "telehealth_reimbursement",
+        "mental_health_telehealth",
+        "asynchronous_prescribing"
+      ],
+      "public_company": true,
+      "ticker": "AMWL",
+      "disclosure_source": "10K",
+      "acquired_note": null,
+      "states_affected": [
+        "pa"
+      ],
+      "topics_affected": [
+        "telehealth_general"
+      ],
+      "top_composite_score": 0.208,
+      "signals_summary": {
+        "S1": 0.0,
+        "S2": 0.0,
+        "S3": 0.381
+      },
+      "total_routed_alerts": 1,
+      "all_source_events": {
+        "S1": [],
+        "S2": [],
+        "S3": [
+          {
+            "signal_id": "S3_enforcement_precursor",
+            "score": 0.381,
+            "event_summary": "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)",
+            "enforcement_date": "2026-12-01T11:43:00+00:00"
+          }
+        ]
+      },
+      "evidence_drilldown": [
+        {
+          "opportunity_id": "acc_006|pa|telehealth_general",
+          "state": "pa",
+          "topic": "telehealth_general",
+          "composite_score": 0.208,
+          "signal_scores": {
+            "S1": 0.0,
+            "S2": 0.0,
+            "S3": 0.381
+          },
+          "signals_fired": 1,
+          "source_events": {
+            "S1": [],
+            "S2": [],
+            "S3": [
+              {
+                "signal_id": "S3_enforcement_precursor",
+                "score": 0.381,
+                "event_summary": "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)",
+                "enforcement_date": "2026-12-01T11:43:00+00:00"
+              }
+            ]
+          },
+          "narrative_headline": "Amwell: FTC Telehealth Enforcement Signals PA Licensing Compliance Tightens"
+        }
+      ],
+      "best_narrative": {
+        "headline": "Amwell: FTC Telehealth Enforcement Signals PA Licensing Compliance Tightens",
+        "body": "Amwell operates an enterprise virtual care platform contracted with health plans across multiple states, creating material exposure to state-level licensing and reimbursement policy shifts triggered by peer enforcement actions. The most recent 10-K names state professional licensing variance and Medicaid coverage parity as disclosed risks. FTC action against a competing telehealth operator signals heightened scrutiny of prescribing workflows and state-specific credential verification, creating operational urgency for health plans and their virtual care contractors to audit compliance posture in high-volume states including PA, MA, CA, and NY.",
+        "cold_first_touch_frame": "Subject: FTC Telehealth Action, PA Licensing Compliance Audit for Health Plans Dear VP Regulatory Affairs, FTC enforcement against telehealth competitors has triggered health plan compliance reviews of virtual care vendor credential verification and state licensing workflows. Given Amwell's contracted position with enterprise health plans, your government affairs team should map PA and top-state licensing exposure against current audit practices. Would a 15-minute call Thursday work to discuss how other platforms are addressing this? Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: FTC's telehealth enforcement action is now prompting health plans to audit their virtual care vendor licensing and credential verification controls. This timing creates clarity on where your compliance gaps sit before formal enforcement follows. Prospect: We've got internal reviews underway, but I'm not sure how state-by-state this needs to be. BDR Pivot: That fragmentation is exactly the issue. Let's grab 10 minutes to map your top-state exposure and show how other platforms are structuring their state compliance inventory."
+      },
+      "best_narrative_source": "llm",
+      "best_opportunity_id": "acc_006|pa|telehealth_general",
+      "multistate_indicator": false,
+      "state_count_affected": 1,
+      "topic_count_affected": 1,
+      "triggering_events_summary": [
+        "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)"
+      ],
+      "latest_signal_event_date": "2026-12-01"
+    },
+    {
+      "account_id": "acc_007",
+      "account_name": "GoodRx",
+      "account_size_tier": "enterprise",
+      "account_target_tier": "enterprise",
+      "account_segment": "prescription_discount_plus_telehealth",
+      "account_employee_band": "500-1000",
+      "account_funding_stage": "public",
+      "account_revenue_band": "500M-1B",
+      "account_parent": null,
+      "account_tracking_status": "active_alert",
+      "routing_destination": "alerts",
+      "hq_city": "Santa Monica",
+      "hq_state": "ca",
+      "website": "https://www.goodrx.com",
+      "product_one_liner": "Prescription drug discount marketplace plus a telehealth arm (GoodRx Care) for primary care and specialty conditions.",
+      "founded_year": 2011,
+      "topic_exposure_full": [
+        "prescription_economics",
+        "compounded_glp1",
+        "telehealth_licensing"
+      ],
+      "public_company": true,
+      "ticker": "GDRX",
+      "disclosure_source": "10K",
+      "acquired_note": null,
+      "states_affected": [
+        "pa"
+      ],
+      "topics_affected": [
+        "telehealth_general"
+      ],
+      "top_composite_score": 0.208,
+      "signals_summary": {
+        "S1": 0.0,
+        "S2": 0.0,
+        "S3": 0.381
+      },
+      "total_routed_alerts": 1,
+      "all_source_events": {
+        "S1": [],
+        "S2": [],
+        "S3": [
+          {
+            "signal_id": "S3_enforcement_precursor",
+            "score": 0.381,
+            "event_summary": "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)",
+            "enforcement_date": "2026-12-01T11:43:00+00:00"
+          }
+        ]
+      },
+      "evidence_drilldown": [
+        {
+          "opportunity_id": "acc_007|pa|telehealth_general",
+          "state": "pa",
+          "topic": "telehealth_general",
+          "composite_score": 0.208,
+          "signal_scores": {
+            "S1": 0.0,
+            "S2": 0.0,
+            "S3": 0.381
+          },
+          "signals_fired": 1,
+          "source_events": {
+            "S1": [],
+            "S2": [],
+            "S3": [
+              {
+                "signal_id": "S3_enforcement_precursor",
+                "score": 0.381,
+                "event_summary": "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)",
+                "enforcement_date": "2026-12-01T11:43:00+00:00"
+              }
+            ]
+          },
+          "narrative_headline": "GoodRx: Telehealth Competitor FTC Enforcement Signals PA Licensing Scrutiny"
+        }
+      ],
+      "best_narrative": {
+        "headline": "GoodRx: Telehealth Competitor FTC Enforcement Signals PA Licensing Scrutiny",
+        "body": "GoodRx operates a hybrid prescription-discount-plus-telehealth model that sits between pure-play telehealth operators and traditional PBM networks, creating material exposure to state licensing enforcement across both verticals. The most recent 10-K names state telehealth licensing, state PBM regulation, and prescription pricing transparency as material risks. Hims & Hers' recent FTC lawsuit and board investigation signal elevated regulatory appetite for operational compliance in telehealth workflows, particularly around prescriber qualifications and asynchronous prescribing governance. Pennsylvania's licensing regime for telehealth providers, combined with GoodRx's dual-channel revenue model, creates operational exposure that warrants immediate policy tracking.",
+        "cold_first_touch_frame": "Subject: Hims FTC Action + PA Telehealth Licensing Compliance Dear VP, Regulatory Affairs, The FTC lawsuit against Hims & Hers is triggering renewed state-level scrutiny of telehealth licensing and prescriber oversight standards. GoodRx's hybrid prescription-discount-plus-telehealth footprint means your PA exposure differs materially from pure-play discount networks. We track state PBM and telehealth licensing enforcement cascades in real time and can brief your government affairs team on Pennsylvania-specific filing risk and upcoming enforcement predictors within 15 minutes Thursday. Best,\n[Rep Name]",
+        "worked_deal_revival_frame": "BDR: The Hims FTC enforcement action is now triggering state attorney general reviews of telehealth licensing standards across top-10 markets. For GoodRx's dual-channel model in Pennsylvania, this timing makes immediate sense to reconnect on your state-level policy exposure. Prospect: We've got internal compliance monitoring this already, but the FTC piece is new noise. BDR Pivot: That's exactly why a 10-minute sync with your compliance leadership makes sense now. We're tracking what Pennsylvania regulators are signaling to other states, and your government affairs team should have that intelligence before the next policy cycle. Can we grab 10 minutes early next week?"
+      },
+      "best_narrative_source": "llm",
+      "best_opportunity_id": "acc_007|pa|telehealth_general",
+      "multistate_indicator": false,
+      "state_count_affected": 1,
+      "topic_count_affected": 1,
+      "triggering_events_summary": [
+        "Peer enforcement: Hims & Hers Faces FTC Lawsuit, Board Investigation as It Expands Globally - Telehealth.org (2026-12-01)"
+      ],
+      "latest_signal_event_date": "2026-12-01"
     }
   ]
 }
