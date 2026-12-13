@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-12T23:25:08+00:00",
+  "started_at": "2026-12-13T23:14:55+00:00",
   "stages": {
     "ingest": {
       "openfda": {
@@ -14,7 +14,7 @@
       "enforcement_news": {
         "items": 7,
         "raw_cfpb": 25,
-        "raw_google": 201
+        "raw_google": 193
       },
       "openstates": {
         "bills": 46,
@@ -23,7 +23,7 @@
       "sec_edgar": {
         "public_accounts_processed": 7,
         "total_topic_hits": 80,
-        "since_date": "2025-12-12"
+        "since_date": "2025-12-13"
       }
     },
     "detect": {
@@ -48,5 +48,5 @@
       "preview_written_to": "data/slack_preview.json"
     }
   },
-  "completed_at": "2026-12-12T23:42:36+00:00"
+  "completed_at": "2026-12-13T23:32:04+00:00"
 }
