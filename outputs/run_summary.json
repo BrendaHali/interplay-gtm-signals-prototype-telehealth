@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-16T03:15:27+00:00",
+  "started_at": "2026-12-16T18:27:54+00:00",
   "stages": {
     "ingest": {
       "openfda": {
@@ -14,10 +14,10 @@
       "enforcement_news": {
         "items": 7,
         "raw_cfpb": 25,
-        "raw_google": 211
+        "raw_google": 214
       },
       "openstates": {
-        "bills": 46,
+        "bills": 50,
         "hearings": 562
       },
       "sec_edgar": {
@@ -48,5 +48,5 @@
       "preview_written_to": "data/slack_preview.json"
     }
   },
-  "completed_at": "2026-12-16T03:33:13+00:00"
+  "completed_at": "2026-12-16T18:45:31+00:00"
 }
