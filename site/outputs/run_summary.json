@@ -1,5 +1,5 @@
 {
-  "started_at": "2026-12-27T14:53:35+00:00",
+  "started_at": "2026-12-28T18:13:52+00:00",
   "stages": {
     "ingest": {
       "openfda": {
@@ -12,9 +12,9 @@
         "total_filings": 0
       },
       "enforcement_news": {
-        "items": 21,
+        "items": 9,
         "raw_cfpb": 25,
-        "raw_google": 230
+        "raw_google": 238
       },
       "openstates": {
         "bills": 52,
@@ -23,13 +23,13 @@
       "sec_edgar": {
         "public_accounts_processed": 7,
         "total_topic_hits": 80,
-        "since_date": "2025-12-27"
+        "since_date": "2025-12-28"
       }
     },
     "detect": {
       "S1_drug_enforcement_cascade": 0,
       "S2_rival_co_mobilization": 0,
-      "S3_enforcement_precursor": 19
+      "S3_enforcement_precursor": 7
     },
     "blend": {
       "raw_opportunity_count": 0,
@@ -48,5 +48,5 @@
       "preview_written_to": "data/slack_preview.json"
     }
   },
-  "completed_at": "2026-12-27T15:11:56+00:00"
+  "completed_at": "2026-12-28T18:33:56+00:00"
 }
